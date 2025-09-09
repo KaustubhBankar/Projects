@@ -1,0 +1,82 @@
+/* About Page Styles */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.about-image {
+    margin: 30px auto;
+    max-width: 500px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Team Section */
+.team {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fafafa;
+    border-radius: 10px;
+}
+
+.team h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.team-members {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.member {
+    background: #fff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.member:hover {
+    transform: translateY(-8px);
+}
+
+.member img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.member h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+    color: #111;
+}
+
+.member p {
+    color: #666;
+    font-size: 0.95rem;
+}
